@@ -1,0 +1,25 @@
+# Java
+*.class
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# IDE
+.idea/
+*.iml
+
+# VS Code local settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
